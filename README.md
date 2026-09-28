@@ -1,6 +1,6 @@
 # iTrack — Anti-Financial Crime Management Platform
 ### CBN Approved · NFIU Compliant · FATF Aligned
-**Powered by GAITECH** | Built for Infinity Microfinance Bank
+**Powered by GAITECH** | Built for Infinity Microfinance Bank and Accion Microfinance Bank
 
 ---
 
@@ -149,7 +149,7 @@ npm run dev
 
 ## Built By
 **GAITECH** — Technology Services
-· Adegoke Adepegba (Co-founder)
+· Emokpaire Isaac (Co-founder)
 contact@gaitech.ng
 
-*Client: Infinity Microfinance Bank*
+*Client: Infinity Microfinance Bank and Accion Microfinance Bank*
